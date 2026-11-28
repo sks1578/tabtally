@@ -12,7 +12,7 @@ There is no separate website to install. Every page is markdown rendered by the 
 - **Demo video** (82 seconds, 1280×720): [docs/demo.mp4](docs/demo.mp4)
 - **Hackathon submission:** [DoraHacks buidl 52275](https://dorahacks.io/build/52275)
 - **Architecture:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- **Repository:** [github.com/wardjoe010/tabtally](https://github.com/wardjoe010/tabtally)
+- **Repository:** [github.com/sks1578/tabtally](https://github.com/sks1578/tabtally)
 
 ## Summary
 
@@ -170,8 +170,8 @@ docs/         demo.mp4, ARCHITECTURE.md
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2026 TabTally contributors.
+[MIT](LICENSE). Copyright (c) 2026 sks1578.
 
 ## Contact
 
-The public repository is [github.com/wardjoe010/tabtally](https://github.com/wardjoe010/tabtally), under [wardjoe010](https://github.com/wardjoe010). Open an issue there.
+The public repository is [github.com/sks1578/tabtally](https://github.com/sks1578/tabtally), under [sks1578](https://github.com/sks1578). Open an issue there.

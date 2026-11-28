@@ -50,8 +50,8 @@ The demo tab is a real three-person Lisbon trip: a 9 GNOT hotel split three ways
 
 ### Repo, demo and tests
 
-- Public repository: https://github.com/wardjoe010/tabtally
-- Demo video: https://github.com/wardjoe010/tabtally/blob/main/docs/demo.mp4
+- Public repository: https://github.com/sks1578/tabtally
+- Demo video: https://github.com/sks1578/tabtally/blob/main/docs/demo.mp4
 - `gno test ./...` covers the library (exact splits, the zero-sum invariant, the settlement plan, payment rules) and the realm (create, expenses, void, coin forwarding, markdown sanitising, render routes).
 
 ### Honest limits
