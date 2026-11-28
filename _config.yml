@@ -1,0 +1,6 @@
+# Site title for GitHub Pages (Jekyll). Without this, the theme uses the
+# repository slug "tabtally" in the page title and the top heading.
+title: TabTally
+description: >-
+  TabTally: split the bill on-chain and settle up in GNOT. A Gno.land realm
+  for the Gnome Tavern hackathon.
