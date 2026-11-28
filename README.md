@@ -12,7 +12,7 @@ There is no separate website to install. Every page is markdown rendered by the 
 - **Demo video** (82 seconds, 1280×720): [docs/demo.mp4](docs/demo.mp4)
 - **Hackathon submission:** [DoraHacks buidl 52275](https://dorahacks.io/build/52275)
 - **Architecture:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- **Repository:** [github.com/sks1578/tabtally](https://github.com/sks1578/tabtally)
+- **Repository:** [github.com/solwhalelabs/tabtally](https://github.com/solwhalelabs/tabtally)
 
 ## Summary
 
@@ -170,8 +170,8 @@ docs/         demo.mp4, ARCHITECTURE.md
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2026 sks1578.
+[MIT](LICENSE). Copyright (c) 2026 SolWhale Labs.
 
 ## Contact
 
-The public repository is [github.com/sks1578/tabtally](https://github.com/sks1578/tabtally), under [sks1578](https://github.com/sks1578). Open an issue there.
+The public repository is [github.com/solwhalelabs/tabtally](https://github.com/solwhalelabs/tabtally), under [SolWhale Labs](https://github.com/solwhalelabs). Open an issue there.
