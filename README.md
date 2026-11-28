@@ -4,6 +4,13 @@
 
 Open a tab with your friends, log who paid for what, and pay what you owe with one transaction. No front end to install: every page is rendered by the realm itself in gnoweb.
 
+## Demo
+
+An 82-second walkthrough of a live tab on the Onyx testnet: three friends open **Lisbon trip**, log a hotel and a taxi, and settle up in GNOT. The video is title cards, the real `gnokey` transactions, and headless captures of the live gnoweb pages.
+
+- [Watch the demo](docs/demo.mp4) (`docs/demo.mp4`, 1280×720)
+- [The same tab, live](https://onyx.testnets.gno.land/r/g1xvwzrawyfk2t6d460efrtark9nzzqnshv6zdfe/tabtally:tab/1)
+
 ## Live on Onyx testnet (`onyx-1`)
 
 | | |
