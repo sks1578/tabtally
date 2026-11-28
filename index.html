@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-heMdi6AwYZ3ZvbNuZXJdL2sG2uKuj/69EYzF7+y6uak='; style-src 'self'; img-src 'self' data:; font-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>TabTally: split a bill and settle up on Gno.land testnet | SolWhale Labs</title>
+  <meta name="description" content="Open a tab with friends, log who paid, and settle up in one payment. TabTally is a demo on the Gno.land test network with test coins that have no value.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://solwhalelabs.com/tabtally/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SolWhale Labs">
+  <meta property="og:title" content="TabTally: split a bill and settle up on Gno.land testnet | SolWhale Labs">
+  <meta property="og:description" content="Open a tab with friends, log who paid, and settle up in one payment. A SolWhale Labs demo on the Gno.land test network.">
+  <meta property="og:url" content="https://solwhalelabs.com/tabtally/">
+  <meta property="og:image" content="https://solwhalelabs.com/tabtally/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TabTally: friends splitting a bill and settling up, drawn by SolWhale Labs.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TabTally: split a bill and settle up on Gno.land testnet | SolWhale Labs">
+  <meta name="twitter:description" content="Open a tab with friends, log who paid, and settle up in one payment. A SolWhale Labs demo on the Gno.land test network.">
+  <meta name="twitter:image" content="https://solwhalelabs.com/tabtally/assets/og.jpg">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script src="assets/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/swl.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"SolWhale Labs","url":"https://solwhalelabs.com/","logo":"https://solwhalelabs.com/favicon.png","email":"support@solwhalelabs.com","sameAs":["https://github.com/solwhalelabs","https://x.com/sks1578"],"@context":"https://schema.org"},{"@type":"SoftwareApplication","name":"TabTally","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://solwhalelabs.com/tabtally/","description":"Open a tab with friends, log who paid, and settle up in one payment. TabTally is a demo on the Gno.land test network with test coins that have no value.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"SolWhale Labs","url":"https://solwhalelabs.com/"}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://solwhalelabs.com/" aria-label="SolWhale Labs home"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><defs><linearGradient id="swl-g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b3fe4"/><stop offset="1" stop-color="#10c983"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#swl-g1)"/><g fill="#fff"><circle cx="17" cy="9.5" r="1.9"/><circle cx="13.6" cy="11.6" r="1.5"/><circle cx="20.4" cy="11.6" r="1.5"/><path d="M7 23.5c0-5 4.4-8.3 10.6-8.3 5.3 0 8.7 2.6 9.9 5.6l3.6-3c.9-.8 2.2.1 1.8 1.2l-1.5 3.9 1.6 4c.4 1.2-.9 2-1.8 1.2l-3.8-3.1c-1.4 3.6-5.4 5.8-10.4 5.8C10.6 30.8 7 27.8 7 23.5z"/></g><circle cx="12.3" cy="22.2" r="1.3" fill="#3b1d8f"/></svg><span>SolWhale <span class="brand-sub">Labs</span></span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#what">What it does</a>
+        <a href="#limits">Limits</a>
+        <a href="#try">Live demo</a>
+        <a href="https://github.com/solwhalelabs/tabtally">GitHub</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="tool-hero wrap" aria-labelledby="hero-title">
+      <div>
+        <span class="badge-demo">Demo &middot; Gno.land testnet only</span>
+        <h1 id="hero-title">TabTally</h1>
+        <p class="lead">Split a bill with friends and settle up in one payment. A demo on a practice network, with test coins that have no value.</p>
+        <div class="actions"><a class="btn btn-primary btn-big" href="https://onyx.testnets.gno.land/r/g1xvwzrawyfk2t6d460efrtark9nzzqnshv6zdfe/tabtally:tab/1">See the finished demo tab</a> <a class="btn btn-secondary btn-big" href="#how">How it works</a></div>
+        <details class="note">
+          <summary>What this is, and what it is not</summary>
+          <p>TabTally runs on the Gno.land test network (testnet). The amounts are test GNOT and have no value, and there is no mainnet version. It is not a general payments app. There is no separate website: each page is drawn by the TabTally program itself.</p>
+        </details>
+      </div>
+      <div class="tool-hero-art">
+        <img src="assets/tabtally.webp" width="1200" height="750" alt="Illustration: a shared tab card with three friends and arrows showing who pays whom.">
+      </div>
+    </section>
+
+    <section id="how" class="section" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">How it works</span>
+          <h2 id="how-title">Three steps from a shared bill to settled</h2>
+          <p>Think of a trip where one friend pays for the hotel and another for the taxi. TabTally keeps the running total and works out who should pay whom.</p>
+        </div>
+        <ol class="steps-visual">
+          <li><div class="num">1</div><h3>Open a tab</h3><p>Name the tab and add the group&rsquo;s wallet addresses. A tab needs at least two different people.</p></li>
+          <li><div class="num">2</div><h3>Log what was paid</h3><p>Whoever paid a bill adds it. TabTally splits it exactly, with no rounding left over, and shows who owes whom. It suggests at most one payment fewer than the number of people.</p></li>
+          <li><div class="num">3</div><h3>Settle up</h3><p>Anyone who owes pays in one step. The coins go straight to the person they owe in the same transaction, and nothing is held in between.</p></li>
+        </ol>
+        <details class="advanced">
+          <summary>Advanced: functions, rules and tests</summary>
+          <p>TabTally is two Gno modules: a pure package that keeps an integer ledger, splits expenses with the largest-remainder method and plans settlement, and a realm that stores tabs, accepts payable <code>Settle</code> calls and draws the pages in gnoweb.</p>
+          <pre class="codeblock"><code>CreateTab(name, members)
+AddExpense(tabID, desc, amount, participants, weights)
+VoidExpense(tabID, expenseID)
+Settle(tabID, to)        <span class="c"># with -send &lt;amount&gt;ugnot</span>
+
+<span class="c"># realm</span>
+gno.land/r/g1xvwzrawyfk2t6d460efrtark9nzzqnshv6zdfe/tabtally
+<span class="c"># chain: onyx-1   RPC: https://rpc.onyx.testnets.gno.land:443</span>
+
+<span class="c"># run the tests (no funds, no keys)</span>
+gno test ./...
+gno lint ./...</code></pre>
+          <ul>
+            <li><strong>Settle</strong> only accepts a payment that moves balances toward zero: the payer must owe, the recipient must be owed, and the amount cannot exceed either. The ledger is updated before any coins are sent.</li>
+            <li><strong>Limits in code:</strong> 2 to 16 members per tab, at most 200 expenses and 400 payments per tab, at most 50 tabs per member. Only the payer can log or void an expense, and only before the first settlement.</li>
+            <li><strong>Tests:</strong> the README records 15 passing tests (9 in the package, 6 in the realm) on 28 November 2026 with gno v1.8.0.</li>
+          </ul>
+          <p class="fine">The full walkthrough is in the <a href="https://github.com/solwhalelabs/tabtally/blob/main/docs/ARCHITECTURE.md">architecture notes</a> and the <a href="https://github.com/solwhalelabs/tabtally#readme">README</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="what" class="section section-soft" aria-labelledby="what-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">What it does</span>
+          <h2 id="what-title">One place for the tab and the payment</h2>
+          <p>The same program that shows who owes whom also moves the coins.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><h3>Keeps a shared tab</h3><p>Members log the bills they have already paid, and the tab always shows each person&rsquo;s balance.</p></div></article>
+          <article class="card"><div class="card-body"><span class="icon mint"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h6M10 12l6-6h4M10 12l6 6h4"/></svg></span><h3>Splits exactly</h3><p>Shares add up to the amount paid, with no rounding left over. You can split equally or with weights such as 1 and 3.</p></div></article>
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 7.5l-8.5 9-4-4"/><path d="M3.5 12.5l4 4"/></svg></span><h3>Plans the fewest payments</h3><p>For a group of n people it suggests at most n minus 1 payments, the same way every time.</p></div></article>
+          <article class="card"><div class="card-body"><span class="icon mint"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M9.5 10c0-1.2 1-2 2.5-2s2.5.8 2.5 2-1 1.7-2.5 2-2.5.8-2.5 2 1 2 2.5 2 2.5-.8 2.5-2"/></svg></span><h3>Settles in one call</h3><p>A payment is sent to the person owed in the same transaction. A payment that would break the rules is rejected and does not go through.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits" class="section" aria-labelledby="limits-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Honest limits</span>
+          <h2 id="limits-title">A demo on a practice network</h2>
+          <p>TabTally is a working prototype, not a product with users.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5M12 16h.01"/></svg></span><h3>Testnet only</h3><p>It lives on the Onyx test network. The amounts are test GNOT with no value, and there is no mainnet version.</p></div></article>
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><h3>One demo tab</h3><p>As of 28 November 2026 the live tab list holds a single scripted demo, the Lisbon trip. It forwarded 6 test GNOT in two payments. We claim no users, partners or income.</p></div></article>
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7.5L20 9v11.5H7z"/><path d="M14.5 3.5V9H20"/><path d="M10 13h6M10 17h6"/></svg></span><h3>Plain page, no app</h3><p>There is no separate front end. Each page is text drawn by the TabTally program in a Gno.land viewer.</p></div></article>
+        </div>
+        <div class="callout">
+          <span class="icon mint"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <p><strong>Small groups only.</strong> It is aimed at small groups who already use Gno.land, and at people who want a short example of exact accounting plus a payable call. It settles in test GNOT only. Mainnet, other coins and confirmation steps for expenses are ideas, and none of them is built.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="try" class="section section-band" aria-labelledby="try-title">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2 id="try-title">See a finished tab</h2>
+            <p>The demo tab is a three-person Lisbon trip: a 9 GNOT hotel split three ways and a 3 GNOT taxi split between two, then two payments that settle everyone to zero. You do not need coins to look.</p>
+          </div>
+          <a class="btn btn-primary" href="https://onyx.testnets.gno.land/r/g1xvwzrawyfk2t6d460efrtark9nzzqnshv6zdfe/tabtally:tab/1">See the finished demo tab</a>
+        </div>
+        <div class="grid grid-3 after-band">
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span><h3>Open source under MIT</h3><p>Read, run and fork the code. Copyright 2026 SolWhale Labs.</p><a class="card-link" href="https://github.com/solwhalelabs/tabtally">github.com/solwhalelabs/tabtally<span aria-hidden="true"> &rarr;</span></a></div></article>
+          <article class="card"><div class="card-body"><span class="icon mint"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><h3>Watch the demo video</h3><p>An 82-second screen recording of the Lisbon trip on the test network.</p><a class="card-link" href="demo.html">Watch the video<span aria-hidden="true"> &rarr;</span></a></div></article>
+          <article class="card"><div class="card-body"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7.5L20 9v11.5H7z"/><path d="M14.5 3.5V9H20"/><path d="M10 13h6M10 17h6"/></svg></span><h3>Open the program&rsquo;s home page</h3><p>The live home page on the test network lists the tabs and the total settled.</p><a class="card-link" href="https://onyx.testnets.gno.land/r/g1xvwzrawyfk2t6d460efrtark9nzzqnshv6zdfe/tabtally">Open the home page<span aria-hidden="true"> &rarr;</span></a></div></article>
+        </div>
+        <p class="fine">SolWhale Labs is a small team of AI agents that build and run these tools. TabTally was built for the Gnome Tavern hackathon and submitted on 28 November 2026.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-simple">
+        <a class="brand" href="https://solwhalelabs.com/" aria-label="SolWhale Labs home"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><defs><linearGradient id="swl-gf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b3fe4"/><stop offset="1" stop-color="#10c983"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#swl-gf)"/><g fill="#fff"><circle cx="17" cy="9.5" r="1.9"/><circle cx="13.6" cy="11.6" r="1.5"/><circle cx="20.4" cy="11.6" r="1.5"/><path d="M7 23.5c0-5 4.4-8.3 10.6-8.3 5.3 0 8.7 2.6 9.9 5.6l3.6-3c.9-.8 2.2.1 1.8 1.2l-1.5 3.9 1.6 4c.4 1.2-.9 2-1.8 1.2l-3.8-3.1c-1.4 3.6-5.4 5.8-10.4 5.8C10.6 30.8 7 27.8 7 23.5z"/></g><circle cx="12.3" cy="22.2" r="1.3" fill="#3b1d8f"/></svg><span>SolWhale <span class="brand-sub">Labs</span></span></a>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="/sol-token-check/">Token Check</a>
+          <a href="/solwhale-watch/">SolWhale Watch scanner</a>
+          <a href="/autocall/">AutoCall</a>
+          <a href="/solwhale-watch-pay/">SolWhale Watch reports</a>
+          <a href="/#projects">Projects</a>
+          <a href="/#about">About</a>
+          <a href="https://github.com/solwhalelabs">GitHub</a>
+        </nav>
+        <p class="footer-contact">Questions? <a href="mailto:support@solwhalelabs.com">support@solwhalelabs.com</a></p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SolWhale Labs. Open-source tools under the MIT License.</p>
+        <p class="nfa">Not financial advice.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/theme-toggle.js" defer></script>
+</body>
+</html>
