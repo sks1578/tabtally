@@ -1,6 +1,11 @@
 # DoraHacks submission copy — TabTally
 
-Paste-ready text for the Gnome Tavern submission form. Nothing here has been submitted yet.
+Submitted on 28 November 2026 to the Gnome Tavern hackathon as
+https://dorahacks.io/build/52275 (status on that date: Under Review).
+The paste-ready form text below is the submitted copy and is kept here for reference.
+The only edit in this file since submission is this status note: the previous
+sentence saying nothing had been submitted yet was out of date.
+
 
 ## Project name
 
